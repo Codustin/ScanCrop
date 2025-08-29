@@ -1,0 +1,207 @@
+{
+    "refgroup_1": {
+        "Sol": [
+            "Background"
+        ],
+        "Blé": [
+            "Blé dur",
+            "Blé tendre",
+            "Inter-espèces graminées",
+            "inter-espèces céréales à paille"
+        ],
+        "Adventices": [
+            "Inter-espèces Légumineuses",
+            "Inter-espèces adventices"
+        ],
+        "Luzerne": [
+            "Luzerne"
+        ],
+        "Autre": [
+            "Betterave sucrière",
+            "Colza",
+            "Féverolle",
+            "Inter-espèces toute végétation",
+            "Lentille",
+            "Lin",
+            "Lupin",
+            "Maïs",
+            "Orge",
+            "Pois",
+            "Pois chiche",
+            "Pomme de terre",
+            "Riz",
+            "Sainfoin",
+            "Sarrazin",
+            "Seigle",
+            "Sorgho",
+            "Tabac",
+            "Tournesol",
+            "Trefle",
+            "Triticale"
+        ]
+    },
+    "refgroup_2": {
+        "Sol": [
+            "Background"
+        ],
+        "Blé": [
+            "Blé dur",
+            "Blé tendre",
+            "Inter-espèces graminées",
+            "Inter-espèces toute végétation",
+            "inter-espèces céréales à paille"
+        ],
+        "Adventices": [
+            "Inter-espèces Légumineuses",
+            "Inter-espèces adventices"
+        ],
+        "Luzerne": [
+            "Luzerne"
+        ],
+        "Autre": [
+            "Betterave sucrière",
+            "Colza",
+            "Féverolle",
+            "Lentille",
+            "Lin",
+            "Lupin",
+            "Maïs",
+            "Orge",
+            "Pois",
+            "Pois chiche",
+            "Pomme de terre",
+            "Riz",
+            "Sainfoin",
+            "Sarrazin",
+            "Seigle",
+            "Sorgho",
+            "Tabac",
+            "Tournesol",
+            "Trefle",
+            "Triticale"
+        ]
+    },
+    "refgroup_3": {
+        "Sol": [
+            "Background"
+        ],
+        "Blé": [
+            "Blé dur",
+            "Blé tendre",
+            "Inter-espèces graminées",
+            "Lin",
+            "inter-espèces céréales à paille"
+        ],
+        "Adventices": [
+            "Inter-espèces Légumineuses",
+            "Inter-espèces adventices"
+        ],
+        "Luzerne": [
+            "Luzerne"
+        ],
+        "Autre": [
+            "Betterave sucrière",
+            "Colza",
+            "Féverolle",
+            "Inter-espèces toute végétation",
+            "Lentille",
+            "Lupin",
+            "Maïs",
+            "Orge",
+            "Pois",
+            "Pois chiche",
+            "Pomme de terre",
+            "Riz",
+            "Sainfoin",
+            "Sarrazin",
+            "Seigle",
+            "Sorgho",
+            "Tabac",
+            "Tournesol",
+            "Trefle",
+            "Triticale"
+        ]
+    },
+    "refgroup_4": {
+        "Sol": [
+            "Background"
+        ],
+        "Blé": [
+            "Blé dur",
+            "Blé tendre",
+            "Inter-espèces graminées",
+            "inter-espèces céréales à paille"
+        ],
+        "Adventices": [
+            "Inter-espèces adventices"
+        ],
+        "Luzerne": [
+            "Inter-espèces Légumineuses",
+            "Luzerne"
+        ],
+        "Autre": [
+            "Betterave sucrière",
+            "Colza",
+            "Féverolle",
+            "Inter-espèces toute végétation",
+            "Lentille",
+            "Lin",
+            "Lupin",
+            "Maïs",
+            "Orge",
+            "Pois",
+            "Pois chiche",
+            "Pomme de terre",
+            "Riz",
+            "Sainfoin",
+            "Sarrazin",
+            "Seigle",
+            "Sorgho",
+            "Tabac",
+            "Tournesol",
+            "Trefle",
+            "Triticale"
+        ]
+    },
+    "refgroup_5": {
+        "Sol": [
+            "Background"
+        ],
+        "Blé": [
+            "Blé dur",
+            "Blé tendre",
+            "Inter-espèces graminées"
+        ],
+        "Adventices": [
+            "Inter-espèces adventices",
+            "inter-espèces céréales à paille"
+        ],
+        "Luzerne": [
+            "Inter-espèces Légumineuses",
+            "Luzerne"
+        ],
+        "Autre": [
+            "Betterave sucrière",
+            "Colza",
+            "Féverolle",
+            "Inter-espèces toute végétation",
+            "Lentille",
+            "Lin",
+            "Lupin",
+            "Maïs",
+            "Orge",
+            "Pois",
+            "Pois chiche",
+            "Pomme de terre",
+            "Riz",
+            "Sainfoin",
+            "Sarrazin",
+            "Seigle",
+            "Sorgho",
+            "Tabac",
+            "Tournesol",
+            "Trefle",
+            "Triticale"
+        ]
+    }
+}

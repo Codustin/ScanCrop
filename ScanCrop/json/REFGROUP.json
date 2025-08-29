@@ -1,0 +1,41 @@
+{
+    "Sol": [
+        "Background"
+    ],
+    "Blé": [
+        "Blé dur",
+        "Blé tendre",
+        "Inter-espèces graminées",
+        "inter-espèces céréales à paille"
+    ],
+    "Adventices": [
+        "Inter-espèces adventices"
+    ],
+    "Luzerne": [
+        "Inter-espèces Légumineuses",
+        "Luzerne"
+    ],
+    "Autre": [
+        "Betterave sucrière",
+        "Colza",
+        "Féverolle",
+        "Inter-espèces toute végétation",
+        "Lentille",
+        "Lin",
+        "Lupin",
+        "Maïs",
+        "Orge",
+        "Pois",
+        "Pois chiche",
+        "Pomme de terre",
+        "Riz",
+        "Sainfoin",
+        "Sarrazin",
+        "Seigle",
+        "Sorgho",
+        "Tabac",
+        "Tournesol",
+        "Trefle",
+        "Triticale"
+    ]
+}

@@ -1,0 +1,67 @@
+ajouter la variance et le min max
+Hauteur du dernier quintile 
+exploiter le canal G pour assainir background entre autre
+modify rectangle selection #5
+
+(Sanitize the code #0.5 )
+
+Add error messages
+
+Ergonomy of the device #6
+
+Export Results (store cropped info in a chosen directory)#4
+
+See how flexible the code is
+
+
+OK---
+Vizualise segmented photos #3 OK!
+
+construction
+Prendre la matrice mask
+Y associer une couleur
+ajouter les pixels sur une matrice
+Convertir la matrice en GBA
+enregistrer le GBA dans un nouveau fichier
+Visualiser le GBA dans l'interface
+
+But: visualiser les photos _class_visualisation dans le canva juste à droite de la photo 
+montrée par la fonction show image avec une légende associée à chaque classe 
+(la correspondance classe/couleur est générée par la fonction build_species_picture, 
+elle associe la premiere couleur avec le premier groupe de classe etc.
+ On peut donc partir du principe que les noms des groupes contenus dans REFGROUP.json
+  correpsondent dans l'ordre aux couleurs à légender. Par exemple la première couleur est "red" 
+  et la première classe dans REFGROUP.json est "Background" ; background devrait donc être associé à "red" ).
+Le programme doit vérifier si il existe dans Class_visualisation un fichier correspondant aux 17 premiers caractères
+du nom de l'image affichée et l'afficher à droite de l'image de base. (Plot104_Camera1_3 par exemple, 
+les noms sont standardisés mais les photos du dossier height ont _height en plus dans leur nom ainsi il
+ faut se limiter aux 17 premiers caractères et ne pas prendre le nom entier) 
+Il doit aussi y avoir une légende avec la couleur associée à l'image si celle-ci s'affiche.
+La photo peut ne pas exister auquel cas rien ne doit être affiché ; elle est générée à la pression du bouton
+ "apply sélection" il faut donc raffraichir l'image lorsque celle ci est générée. 
+à mon avis l'affichage de cette photo _class_visualisation devrait être liée à la fonction show_image.
+Il peut y avoir des problèmes d'affichage si les listes ne sont pas encore chargées. 
+Il faut donc que les légendes se chargent une fois que le json référence est chargé.
+----
+Load directory -> chemin précédent sur le fichier suivant ok
+Add heights #1 OK
+
+
+
+background -> Where 255,0,0 , True Else false
+
+blue x background
+
+where 
+
+Sony X2 angle d'acquisition des photos
+DPCA analyse 
+
+epiaison
+06-7 mai 
+10% plus hauts hauteurs
+phénotypage de peuplement
+na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na, na
+
+These are code snippets from a python script. Can you analyze it and add a button in the main canva with the current imported libraries that allows to make a selection with a polygon (ctrl + click and when release the last point clicked link with the first point clicked and that is the selection). The selection will be treated the same way as the rectangle selection in the code. From the polygon coordinates, take the leftmost x and trace a vertical line ; same for the rightmost x. Take the highest y and trace an horizontal line, same for lowest y. These lines define a rectangle surrounding the polygon. Crop this rectangle the same way as the rectangle selection but save the polygon shape and during the matrices definition set the value of the alpha matrix elements that are outside the polygon to 0, the other beeing at 255 as for the rectangle selection.
+
